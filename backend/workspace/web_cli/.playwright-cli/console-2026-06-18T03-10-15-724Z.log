@@ -1,0 +1,6 @@
+[     849ms] [LOG] AvPlayer running by no-IE, Chrome likely @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:234
+[   14743ms] [LOG] AvPlayer running by no-IE, Chrome likely @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:234
+[   14943ms] [LOG] CONCAT_ROUTES [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:87
+[   15108ms] [LOG] 链接成功 Event @ http://192.168.80.158:8104/js/chunk-3ae31cce.6b1f9c5c.js:0
+[   15109ms] [LOG] 心跳正常 @ http://192.168.80.158:8104/js/chunk-3ae31cce.6b1f9c5c.js:0
+[   15451ms] [LOG] getNextRoute:currentRoute name Home @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:175

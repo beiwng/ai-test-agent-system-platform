@@ -1,0 +1,27 @@
+{
+  "$schema": "https://langgra.ph/schema.json",
+  "_buildId": "id_MC81OmFIVnBZMlhtbjdQcGs2MDZRVWxoV1E9PToyMjk1N2U2Mw==",
+  "dependencies": [
+    "."
+  ],
+  "_deployId": "id_MS81OmFIVnBZMlhtbjdQcGs2MDZRVWxoV1E9PToyMjk1N2U2Mw==",
+  "graphs": {
+    "testcase_generator_agent": {
+      "path": "./backend/app/agents/testcase/agent.py:agent"
+    },
+    "api_agent": {
+      "path": "./backend/app/agents/api/agent.py:agent"
+    },
+    "security_agent": {
+      "path": "./backend/app/agents/security/agent.py:agent"
+    },
+    "web_agent": {
+      "path": "./backend/app/agents/web_cli/agent.py:agent"
+    }
+  },
+  "_releaseId": "id_Mi81OmFIVnBZMlhtbjdQcGs2MDZRVWxoV1E9PToyMjk1N2U2Mw==",
+  "env": ".env",
+  "_versionId": "id_My81OmFIVnBZMlhtbjdQcGs2MDZRVWxoV1E9PToyMjk1N2U2Mw==",
+  "image_distro": "wolfi",
+  "_buildHash": "NC81OmFIVnBZMlhtbjdQcGs2MDZRVWxoV1E9PToyMjk1N2U2Mw=="
+}

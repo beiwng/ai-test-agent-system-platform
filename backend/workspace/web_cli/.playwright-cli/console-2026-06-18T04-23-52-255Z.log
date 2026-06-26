@@ -1,0 +1,83 @@
+[    1012ms] [LOG] AvPlayer v2.0.4 running by no-IE, Chrome likely @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:234
+[    1892ms] [LOG] CONCAT_ROUTES [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:87
+[    2260ms] [LOG] liuming @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:181
+[    2261ms] [LOG] init @ http://192.168.80.158:8888/js/chunk-82478d8e.e417d91c.js:0
+[    2356ms] [LOG] 链接成功 Event @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:181
+[    2413ms] [LOG] getNextRoute:currentRoute name comprehensive-search @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:177
+[   48201ms] [LOG] DIV  综合搜索v6.4 IP地址 - 上网用户上网用户 - IP地址 liuming  用户信息退回门户 综合搜索高级搜索搜索历史通话收藏垃圾邮件同义词库       关键词库搜索设置    
+                  全局设置
+              结果获取数量    每页显示结果条数      同义词搜索
+                  综合搜索设置
+                相关搜索  过滤垃圾邮件    综合搜索中特殊符号均为半角，搜索时建议不要以符号开头，输入的关键词越多结果越精确 1、通配搜索。*，代表0个、1个或者多个字符。例如输入abc*，可匹配abcd，abcde；?，代表1个字符。例如输入abc?，abcd 、abce可以被命中，但abc、abcde不可被命中2、整句搜索，使用双引号代表整句搜索。例如输入"abc efg"，可匹配abc efg，而efg abc不可匹配3、组合搜索，输入的内容，建议使用()明确组合的优先级4、正则搜索。表达式需要以R:开头。支持. *   + ? () []  | @5、7位及以上纯数字支持*后缀匹配，仅支持Call/SMS/Fax。例如输入*1234567，可以命中21312345676、URL地址搜索不支持?通配搜索7、组合查询模式不支持正则搜索和通配搜索综合搜索       搜 索  重置采集时间      今天
+        最近3天
+        最近7天
+        最近30天
+        最近90天
+        自定义
+         数据来源   
+        全选
+      
+            LIS
+               Call  SMS  Fax  
+            RADIUS
+              排序方式 相关排序采集时间兴趣排序 @ :0
+[   48202ms] [LOG] DIV biz-main 综合搜索v6.4 IP地址 - 上网用户上网用户 - IP地址 liuming  用户信息退回门户 综合搜索高级搜索搜索历史通话收藏垃圾邮件同义词库       关键词库搜索设置    
+                  全局设置
+              结果获取数量    每页显示结果条数      同义词搜索
+                  综合搜索设置
+                相关搜索  过滤垃圾邮件    综合搜索中特殊符号均为半角，搜索时建议不要以符号开头，输入的关键词越多结果越精确 1、通配搜索。*，代表0个、1个或者多个字符。例如输入abc*，可匹配abcd，abcde；?，代表1个字符。例如输入abc?，abcd 、abce可以被命中，但abc、abcde不可被命中2、整句搜索，使用双引号代表整句搜索。例如输入"abc efg"，可匹配abc efg，而efg abc不可匹配3、组合搜索，输入的内容，建议使用()明确组合的优先级4、正则搜索。表达式需要以R:开头。支持. *   + ? () []  | @5、7位及以上纯数字支持*后缀匹配，仅支持Call/SMS/Fax。例如输入*1234567，可以命中21312345676、URL地址搜索不支持?通配搜索7、组合查询模式不支持正则搜索和通配搜索综合搜索       搜 索  重置采集时间      今天
+        最近3天
+        最近7天
+        最近30天
+        最近90天
+        自定义
+         数据来源   
+        全选
+      
+            LIS
+               Call  SMS  Fax  
+            RADIUS
+              排序方式 相关排序采集时间兴趣排序 @ :0
+[   48202ms] [LOG] DIV layout 综合搜索v6.4 IP地址 - 上网用户上网用户 - IP地址 liuming  用户信息退回门户 综合搜索高级搜索搜索历史通话收藏垃圾邮件同义词库       关键词库搜索设置    
+                  全局设置
+              结果获取数量    每页显示结果条数      同义词搜索
+                  综合搜索设置
+                相关搜索  过滤垃圾邮件    综合搜索中特殊符号均为半角，搜索时建议不要以符号开头，输入的关键词越多结果越精确 1、通配搜索。*，代表0个、1个或者多个字符。例如输入abc*，可匹配abcd，abcde；?，代表1个字符。例如输入abc?，abcd 、abce可以被命中，但abc、abcde不可被命中2、整句搜索，使用双引号代表整句搜索。例如输入"abc efg"，可匹配abc efg，而efg abc不可匹配3、组合搜索，输入的内容，建议使用()明确组合的优先级4、正则搜索。表达式需要以R:开头。支持. *   + ? () []  | @5、7位及以上纯数字支持*后缀匹配，仅支持Call/SMS/Fax。例如输入*1234567，可以命中21312345676、URL地址搜索不支持?通配搜索7、组合查询模式不支持正则搜索和通配搜索综合搜索       搜 索  重置采集时间      今天
+        最近3天
+        最近7天
+        最近30天
+        最近90天
+        自定义
+         数据来源   
+        全选
+      
+            LIS
+               Call  SMS  Fax  
+            RADIUS
+              排序方式 相关排序采集时间兴趣排序 @ :0
+[   48202ms] [LOG] DIV main ivu-layout ivu-layout-has-sider 综合搜索高级搜索搜索历史通话收藏垃圾邮件同义词库       关键词库搜索设置    
+                  全局设置
+              结果获取数量    每页显示结果条数      同义词搜索
+                  综合搜索设置
+                相关搜索  过滤垃圾邮件    综合搜索中特殊符号均为半角，搜索时建议不要以符号开头，输入的关键词越多结果越精确 1、通配搜索。*，代表0个、1个或者多个字符。例如输入abc*，可匹配abcd，abcde；?，代表1个字符。例如输入abc?，abcd 、abce可以被命中，但abc、abcde不可被命中2、整句搜索，使用双引号代表整句搜索。例如输入"abc efg"，可匹配abc efg，而efg abc不可匹配3、组合搜索，输入的内容，建议使用()明确组合的优先级4、正则搜索。表达式需要以R:开头。支持. *   + ? () []  | @5、7位及以上纯数字支持*后缀匹配，仅支持Call/SMS/Fax。例如输入*1234567，可以命中21312345676、URL地址搜索不支持?通配搜索7、组合查询模式不支持正则搜索和通配搜索综合搜索       搜 索  重置采集时间      今天
+        最近3天
+        最近7天
+        最近30天
+        最近90天
+        自定义
+         数据来源   
+        全选
+      
+            LIS
+               Call  SMS  Fax  
+            RADIUS
+              排序方式 相关排序采集时间兴趣排序 @ :0
+[   48202ms] [LOG] DIV left-sider ivu-layout-sider 综合搜索高级搜索搜索历史通话收藏垃圾邮件同义词库 @ :0
+[   48202ms] [LOG] DIV ivu-layout-sider-children 综合搜索高级搜索搜索历史通话收藏垃圾邮件同义词库 @ :0
+[   48202ms] [LOG] DIV side-menu-wrapper 综合搜索高级搜索搜索历史通话收藏垃圾邮件同义词库 @ :0
+[   48202ms] [LOG] SPAN  搜索历史 @ :0
+[   48203ms] [LOG] DIV ivu-tooltip-popper ivu-tooltip-dark ivu-tooltip-transfer v-transfer-dom 搜索历史 @ :0
+[   48203ms] [LOG] DIV ivu-tooltip-content 搜索历史 @ :0
+[   48203ms] [LOG] DIV ivu-tooltip-inner 搜索历史 @ :0
+[   77955ms] [LOG] route:beforeEach fromName comprehensive-search toName history-record undefined undefined @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:177
+[   77955ms] [LOG] route:beforeEach getRouteFromTo {name: history-record, meta: Object, path: /historySetting, hash: , query: Object} @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:177

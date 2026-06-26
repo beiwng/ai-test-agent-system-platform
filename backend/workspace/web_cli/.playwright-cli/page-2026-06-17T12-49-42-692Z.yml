@@ -1,0 +1,168 @@
+- generic [ref=e1]:
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - img [ref=e9] [cursor=pointer]
+        - generic [ref=e10] [cursor=pointer]: CBP
+        - generic [ref=e11]: v6.4
+      - generic [ref=e12]:
+        - generic [ref=e14]:
+          - generic "工具箱" [ref=e15]: 
+          - generic [ref=e16]: 
+        - generic "消息推送" [ref=e20] [cursor=pointer]: 
+        - generic "系统设置" [ref=e21] [cursor=pointer]: 
+        - generic [ref=e25] [cursor=pointer]:
+          - img [ref=e27]
+          - generic "liuming" [ref=e28]
+          - generic [ref=e29]: 
+    - generic [ref=e30]:
+      - heading "常用应用" [level=4] [ref=e31]
+      - list [ref=e32]:
+        - link "综合搜索" [active] [ref=e33] [cursor=pointer]:
+          - /url: http://192.168.80.158:8888/#/search?appId=23&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+          - listitem [ref=e34]:
+            - generic [ref=e36]:
+              - paragraph [ref=e37]: 综合搜索
+              - paragraph [ref=e38]
+        - link "线索侦查" [ref=e39] [cursor=pointer]:
+          - /url: http://192.168.80.158:8108/#/?appId=91&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+          - listitem [ref=e40]:
+            - generic [ref=e42]:
+              - paragraph [ref=e43]: 线索侦查
+              - paragraph [ref=e44]
+        - link "规则中心" [ref=e45] [cursor=pointer]:
+          - /url: http://192.168.80.158:8118/#/?appId=158&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+          - listitem [ref=e46]:
+            - generic [ref=e48]:
+              - paragraph [ref=e49]: 规则中心
+              - paragraph [ref=e50]
+        - link "Centre d'information NF NF info center" [ref=e51] [cursor=pointer]:
+          - /url: http://192.168.80.158:8115/#/?appId=159&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+          - listitem [ref=e52]:
+            - generic [ref=e54]:
+              - paragraph [ref=e55]: Centre d'information NF
+              - paragraph [ref=e56]: NF info center
+        - link "报表中心 Report Center" [ref=e57] [cursor=pointer]:
+          - /url: http://192.168.80.158:8112/#/?appId=125&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+          - listitem [ref=e58]:
+            - generic [ref=e60]:
+              - paragraph [ref=e61]: 报表中心
+              - paragraph [ref=e62]: Report Center
+    - generic [ref=e64]:
+      - generic [ref=e65]:
+        - heading "线索挖掘类应用" [level=4] [ref=e66]
+        - list [ref=e67]:
+          - link "综合搜索" [ref=e68] [cursor=pointer]:
+            - /url: http://192.168.80.158:8888/#/search?appId=23&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+            - listitem [ref=e69]:
+              - generic [ref=e71]:
+                - paragraph [ref=e72]: 综合搜索
+                - paragraph [ref=e73]
+          - link "搜索自动化系统" [ref=e74] [cursor=pointer]:
+            - /url: http://192.168.80.189:8888/#/search?appId=152&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+            - listitem [ref=e75]:
+              - generic [ref=e77]:
+                - paragraph [ref=e78]: 搜索自动化系统
+                - paragraph [ref=e79]
+          - link "线索侦查" [ref=e80] [cursor=pointer]:
+            - /url: http://192.168.80.158:8108/#/?appId=91&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+            - listitem [ref=e81]:
+              - generic [ref=e83]:
+                - paragraph [ref=e84]: 线索侦查
+                - paragraph [ref=e85]
+          - link "群组挖掘" [ref=e86] [cursor=pointer]:
+            - /url: http://192.168.80.158:8128/#/?appId=119&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+            - listitem [ref=e87]:
+              - generic [ref=e89]:
+                - paragraph [ref=e90]: 群组挖掘
+                - paragraph [ref=e91]
+          - link "专题" [ref=e92] [cursor=pointer]:
+            - /url: http://192.168.80.158:8117/#/?appId=155&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+            - listitem [ref=e93]:
+              - generic [ref=e95]:
+                - paragraph [ref=e96]: 专题
+                - paragraph [ref=e97]
+      - generic [ref=e98]:
+        - heading "线索分析类应用" [level=4] [ref=e99]
+        - list [ref=e100]:
+          - link "全息档案" [ref=e101] [cursor=pointer]:
+            - /url: http://192.168.80.158:8109/#/?appId=92&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+            - listitem [ref=e102]:
+              - generic [ref=e104]:
+                - paragraph [ref=e105]: 全息档案
+                - paragraph [ref=e106]
+          - link "统计分析" [ref=e107] [cursor=pointer]:
+            - /url: http://192.168.80.158:8111/#/?appId=121&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+            - listitem [ref=e108]:
+              - generic [ref=e110]:
+                - paragraph [ref=e111]: 统计分析
+                - paragraph [ref=e112]
+          - link "DDoS防护系统" [ref=e113] [cursor=pointer]:
+            - /url: http://192.168.80.158:9068/#/?appId=123&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+            - listitem [ref=e114]:
+              - generic [ref=e116]:
+                - paragraph [ref=e117]: DDoS防护系统
+                - paragraph [ref=e118]
+      - generic [ref=e119]:
+        - heading "线索跟踪类应用" [level=4] [ref=e120]
+        - list [ref=e121]:
+          - link "案件系统" [ref=e122] [cursor=pointer]:
+            - /url: http://192.168.80.158:8105/#/?appId=75&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+            - listitem [ref=e123]:
+              - generic [ref=e125]:
+                - paragraph [ref=e126]: 案件系统
+                - paragraph [ref=e127]
+      - generic [ref=e128]:
+        - heading "运管控类应用" [level=4] [ref=e129]
+        - list [ref=e130]:
+          - link "基础库" [ref=e131] [cursor=pointer]:
+            - /url: http://192.168.80.158:8110/#/?appId=102&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+            - listitem [ref=e132]:
+              - generic [ref=e134]:
+                - paragraph [ref=e135]: 基础库
+                - paragraph [ref=e136]
+          - link "网管系统" [ref=e137] [cursor=pointer]:
+            - /url: http://192.168.80.158:8877/#/?appId=117&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+            - listitem [ref=e138]:
+              - generic [ref=e140]:
+                - paragraph [ref=e141]: 网管系统
+                - paragraph [ref=e142]
+          - link "报表中心 Report Center" [ref=e143] [cursor=pointer]:
+            - /url: http://192.168.80.158:8112/#/?appId=125&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+            - listitem [ref=e144]:
+              - generic [ref=e146]:
+                - paragraph [ref=e147]: 报表中心
+                - paragraph [ref=e148]: Report Center
+          - link "安全检测" [ref=e149] [cursor=pointer]:
+            - /url: http://192.168.80.158:8018/#/home?appId=149&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+            - listitem [ref=e150]:
+              - generic [ref=e152]:
+                - paragraph [ref=e153]: 安全检测
+                - paragraph [ref=e154]
+          - link "规则中心" [ref=e155] [cursor=pointer]:
+            - /url: http://192.168.80.158:8118/#/?appId=158&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+            - listitem [ref=e156]:
+              - generic [ref=e158]:
+                - paragraph [ref=e159]: 规则中心
+                - paragraph [ref=e160]
+          - link "Centre d'information NF NF info center" [ref=e161] [cursor=pointer]:
+            - /url: http://192.168.80.158:8115/#/?appId=159&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+            - listitem [ref=e162]:
+              - generic [ref=e164]:
+                - paragraph [ref=e165]: Centre d'information NF
+                - paragraph [ref=e166]: NF info center
+      - generic [ref=e167]:
+        - heading "基础管理类应用" [level=4] [ref=e168]
+        - list [ref=e169]:
+          - link "数据恢复应用 Data Recovery" [ref=e170] [cursor=pointer]:
+            - /url: http://192.168.80.158:8155/#/?appId=160&_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6MTc4MTcwMDU1ODQwOSwidXNlcl9pZCI6Ijc5MjMzMzIiLCJ1c2VyX2FjY291bnQiOiJsaXVtaW5nIiwiZXhwIjoxNzgxNzAwNTYxfQ.4noDjLd7V7_XaGH_PPMXNZXld5EJV8mgyA59j0iS8xI&lang=zh-CN&userName=liuming&userImage=undefined&userId=7923332
+            - listitem [ref=e171]:
+              - generic [ref=e173]:
+                - paragraph [ref=e174]: 数据恢复应用
+                - paragraph [ref=e175]: Data Recovery
+  - text:    
+  - generic:  *    
+  - text:    
+  - generic:  *    
+  - generic: 
+  - text:  

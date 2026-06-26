@@ -1,0 +1,6 @@
+[    1335ms] [LOG] AvPlayer v2.0.4 running by no-IE, Chrome likely @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:234
+[    1688ms] [LOG] CONCAT_ROUTES [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:87
+[    2045ms] [LOG] liuming @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:181
+[    2046ms] [LOG] init @ http://192.168.80.158:8888/js/chunk-82478d8e.e417d91c.js:0
+[    2113ms] [LOG] 链接成功 Event @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:181
+[    2206ms] [LOG] getNextRoute:currentRoute name comprehensive-search @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:177

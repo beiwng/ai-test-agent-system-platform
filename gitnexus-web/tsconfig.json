@@ -1,0 +1,16 @@
+{
+  "files": [],
+  "_buildId": "id_MC81OmFIVnBZMlhtbjdQcGs2MDZURzFJYlE9PTpmNTg3YTAyYw==",
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.node.json"
+    }
+  ],
+  "_deployId": "id_MS81OmFIVnBZMlhtbjdQcGs2MDZURzFJYlE9PTpmNTg3YTAyYw==",
+  "_releaseId": "id_Mi81OmFIVnBZMlhtbjdQcGs2MDZURzFJYlE9PTpmNTg3YTAyYw==",
+  "_versionId": "id_My81OmFIVnBZMlhtbjdQcGs2MDZURzFJYlE9PTpmNTg3YTAyYw==",
+  "_buildHash": "NC81OmFIVnBZMlhtbjdQcGs2MDZURzFJYlE9PTpmNTg3YTAyYw=="
+}

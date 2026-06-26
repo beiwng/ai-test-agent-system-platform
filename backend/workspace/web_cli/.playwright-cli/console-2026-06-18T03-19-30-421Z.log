@@ -1,0 +1,5 @@
+[     453ms] [LOG] AvPlayer v2.0.4 running by no-IE, Chrome likely @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:234
+[     620ms] [LOG] 获取菜单信息错误 undefined @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:250
+[     625ms] [LOG] {msg: failed, code: 302, data: http://192.168.80.158:8104/#/login} @ http://192.168.80.158:8888/js/app.a99a5709.js:0
+[     704ms] [LOG]  @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:181
+[    1152ms] [LOG] AvPlayer running by no-IE, Chrome likely @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:234

@@ -1,0 +1,10 @@
+- generic [ref=e178]:
+  - img "404" [ref=e179]
+  - generic:
+    - heading "404" [level=4] [ref=e180]
+    - heading "页面好像飞走了" [level=5] [ref=e181]
+  - generic [ref=e182]:
+    - button "返回首页" [ref=e183] [cursor=pointer]:
+      - generic [ref=e184]: 返回首页
+    - button "返回上一页(5s)" [ref=e185] [cursor=pointer]:
+      - generic [ref=e186]: 返回上一页(5s)

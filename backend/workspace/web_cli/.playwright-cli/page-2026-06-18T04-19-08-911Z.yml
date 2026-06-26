@@ -1,0 +1,35 @@
+- generic [ref=e6]:
+  - generic [ref=e7]:
+    - heading " Google Chrome" [level=3] [ref=e8]:
+      - generic [ref=e9]: 
+      - text: Google Chrome
+    - paragraph [ref=e10]:
+      - link "Google Chrome 109.0.5414.120 " [ref=e11] [cursor=pointer]:
+        - /url: javascript:;
+        - text: Google Chrome 109.0.5414.120
+        - generic [ref=e12]: 
+  - generic [ref=e13]:
+    - paragraph [ref=e15] [cursor=pointer]: 背景图片切换
+    - generic [ref=e16]:
+      - heading "CBP 6.4" [level=4] [ref=e18]
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: 用户名
+          - generic [ref=e23]:
+            - generic [ref=e24]:
+              - text: 
+              - textbox "请输入用户名" [ref=e25]: liuming
+            - generic [ref=e43]: 请输入用户名
+        - generic [ref=e26]:
+          - generic [ref=e27]: 密码
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - generic [ref=e31]: 
+              - text: 
+              - textbox "请输入密码" [ref=e32]: lm123456
+            - generic [ref=e44]: 请输入密码
+        - generic [ref=e35] [cursor=pointer]:
+          - checkbox "记住用户名和密码，在本计算机上" [ref=e38]
+          - text: 记住用户名和密码，在本计算机上
+        - button "登录" [active] [ref=e41] [cursor=pointer]:
+          - generic [ref=e42]: 登录

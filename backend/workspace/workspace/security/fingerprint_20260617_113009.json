@@ -1,0 +1,7 @@
+{
+  "target": "http://192.168.80.158:8104/",
+  "technologies": [],
+  "waf": null,
+  "headers": {},
+  "server": null
+}

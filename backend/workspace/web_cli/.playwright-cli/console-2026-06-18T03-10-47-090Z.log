@@ -1,0 +1,8 @@
+[     322ms] [LOG] AvPlayer v2.0.4 running by no-IE, Chrome likely @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:234
+[     676ms] [LOG] CONCAT_ROUTES [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:87
+[     960ms] [LOG] liuming @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:181
+[     963ms] [LOG] init @ http://192.168.80.158:8888/js/chunk-82478d8e.e417d91c.js:0
+[    1024ms] [LOG] 链接成功 Event @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:181
+[    1186ms] [LOG] getNextRoute:currentRoute name comprehensive-search @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:177
+[   19840ms] [LOG] route:beforeEach fromName comprehensive-search toName history-record undefined undefined @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:177
+[   19840ms] [LOG] route:beforeEach getRouteFromTo {name: history-record, meta: Object, path: /historySetting, hash: , query: Object} @ http://192.168.80.158:8888/js/chunk-vendors.8068fad7.js:177

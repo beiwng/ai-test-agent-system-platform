@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "skipLibCheck": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "noEmit": true,
+    "types": [
+      "node"
+    ]
+  },
+  "_buildId": "id_MC81OmFIVnBZMlhtbjdQcGs2MDZiekZvZHc9PTo1ZTI2NDYxZQ==",
+  "include": [
+    "vite.config.ts"
+  ],
+  "_deployId": "id_MS81OmFIVnBZMlhtbjdQcGs2MDZiekZvZHc9PTo1ZTI2NDYxZQ==",
+  "_releaseId": "id_Mi81OmFIVnBZMlhtbjdQcGs2MDZiekZvZHc9PTo1ZTI2NDYxZQ==",
+  "_versionId": "id_My81OmFIVnBZMlhtbjdQcGs2MDZiekZvZHc9PTo1ZTI2NDYxZQ==",
+  "_buildHash": "NC81OmFIVnBZMlhtbjdQcGs2MDZiekZvZHc9PTo1ZTI2NDYxZQ=="
+}

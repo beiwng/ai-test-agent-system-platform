@@ -1,0 +1,17 @@
+[     470ms] [LOG] AvPlayer running by no-IE, Chrome likely @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:234
+[   38493ms] [LOG] <input autocomplete="off" spellcheck="false" type="text" placeholder="请输入用户名" maxlength="64" class="ivu-input ivu-input-default"> @ :0
+[   38494ms] [LOG] <input autocomplete="off" spellcheck="false" type="password" placeholder="请输入密码" maxlength="256" class="ivu-input ivu-input-default"> @ :0
+[   38494ms] [LOG] <input type="checkbox" class="ivu-checkbox-input"> @ :0
+[  165344ms] [LOG] 0 ivu-input ivu-input-default text 请输入用户名 @ :0
+[  165344ms] [LOG] 1 ivu-input ivu-input-default password 请输入密码 @ :0
+[  165344ms] [LOG] 2 ivu-checkbox-input checkbox  @ :0
+[  236177ms] [LOG] AvPlayer running by no-IE, Chrome likely @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:234
+[  236518ms] [LOG] CONCAT_ROUTES [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:87
+[  236624ms] [LOG] 链接成功 Event @ http://192.168.80.158:8104/js/chunk-3ae31cce.6b1f9c5c.js:0
+[  236643ms] [LOG] 心跳正常 @ http://192.168.80.158:8104/js/chunk-3ae31cce.6b1f9c5c.js:0
+[  237031ms] [LOG] getNextRoute:currentRoute name Home @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:175
+[  266754ms] [LOG] 心跳正常 @ http://192.168.80.158:8104/js/chunk-3ae31cce.6b1f9c5c.js:0
+[  296751ms] [LOG] 心跳正常 @ http://192.168.80.158:8104/js/chunk-3ae31cce.6b1f9c5c.js:0
+[  326726ms] [LOG] 心跳正常 @ http://192.168.80.158:8104/js/chunk-3ae31cce.6b1f9c5c.js:0
+[  357107ms] [LOG] 心跳正常 @ http://192.168.80.158:8104/js/chunk-3ae31cce.6b1f9c5c.js:0
+[  386763ms] [LOG] 心跳正常 @ http://192.168.80.158:8104/js/chunk-3ae31cce.6b1f9c5c.js:0

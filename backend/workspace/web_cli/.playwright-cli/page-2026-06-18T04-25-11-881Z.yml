@@ -1,0 +1,509 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - img [ref=e8] [cursor=pointer]
+        - text: 综合搜索
+        - generic [ref=e9]: v6.4
+      - generic [ref=e10]:
+        - generic [ref=e13] [cursor=pointer]: 
+        - generic [ref=e15]:
+          - generic "工具箱" [ref=e16]: 
+          - generic [ref=e17]: 
+        - generic "消息推送" [ref=e21] [cursor=pointer]: 
+        - generic [ref=e26] [cursor=pointer]:
+          - img [ref=e28]
+          - generic "liuming" [ref=e29]
+          - generic [ref=e30]: 
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - text: 
+        - generic [ref=e33]:
+          - link [ref=e35] [cursor=pointer]:
+            - /url: javascript:;
+            - img [ref=e36]
+          - generic [ref=e37]:
+            - list [ref=e38]:
+              - listitem [ref=e39] [cursor=pointer]:
+                - generic [ref=e40]: 
+                - generic [ref=e41]: 综合搜索
+              - listitem [ref=e42] [cursor=pointer]:
+                - generic [ref=e43]: 
+                - generic [ref=e44]: 高级搜索
+              - listitem [ref=e45] [cursor=pointer]:
+                - generic [ref=e46]: 
+                - generic [ref=e47]: 搜索历史
+              - listitem [ref=e48] [cursor=pointer]:
+                - generic [ref=e49]: 
+                - generic [ref=e50]: 通话收藏
+              - listitem [ref=e51] [cursor=pointer]:
+                - generic [ref=e52]: 
+                - generic [ref=e53]: 垃圾邮件
+              - listitem [ref=e54] [cursor=pointer]:
+                - generic [ref=e55]: 
+                - generic [ref=e56]: 同义词库
+            - text:      
+        - text: 
+      - generic [ref=e57]:
+        - generic [ref=e60]:
+          - generic [ref=e155]:
+            - heading "搜索历史" [level=3] [ref=e157]:
+              - img [ref=e158]
+              - generic [ref=e159]: 搜索历史
+            - generic [ref=e160]:
+              - button "删除" [ref=e162] [cursor=pointer]:
+                - generic [ref=e163]: 删除
+              - generic [ref=e165]:
+                - generic [ref=e166]:
+                  - generic [ref=e167]: 搜索时间
+                  - generic [ref=e171]:
+                    - generic [ref=e173]: 
+                    - text: 
+                    - textbox [ref=e174]
+                - generic [ref=e175]:
+                  - generic [ref=e176]: 搜索方式
+                  - generic [ref=e180] [cursor=pointer]:
+                    - generic [ref=e181]: 全部
+                    - generic [ref=e182]: 
+                - generic [ref=e183]:
+                  - generic [ref=e184]: 关键词
+                  - generic [ref=e186]:
+                    - text: 
+                    - textbox "请输入查询内容" [ref=e187]
+                    - generic [ref=e189]: 
+                - generic [ref=e191]:
+                  - button "查询" [ref=e192] [cursor=pointer]:
+                    - generic [ref=e193]: 查询
+                  - button "重置" [ref=e194] [cursor=pointer]:
+                    - generic [ref=e195]: 重置
+            - generic [ref=e198]:
+              - table [ref=e200]:
+                - rowgroup [ref=e210]:
+                  - row "No 搜索方式 关键词 / 筛选器 开始时间 结束时间 搜索时间 操作" [ref=e211]:
+                    - columnheader [ref=e212]:
+                      - checkbox [ref=e217] [cursor=pointer]
+                    - columnheader "No" [ref=e218]:
+                      - generic [ref=e219]: "No"
+                    - columnheader "搜索方式" [ref=e220]:
+                      - generic [ref=e221]: 搜索方式
+                    - columnheader "关键词 / 筛选器" [ref=e222]:
+                      - generic [ref=e223]: 关键词 / 筛选器
+                    - columnheader "开始时间" [ref=e225]:
+                      - generic [ref=e226]: 开始时间
+                    - columnheader "结束时间" [ref=e227]:
+                      - generic [ref=e228]: 结束时间
+                    - columnheader "搜索时间" [ref=e229]:
+                      - generic [ref=e230]: 搜索时间
+                    - columnheader "操作" [ref=e231]:
+                      - generic [ref=e232]: 操作
+                    - columnheader
+              - table [ref=e234]:
+                - rowgroup [ref=e244]:
+                  - row "1 高级搜索 Email 12-06-2026 00:00:00 18-06-2026 23:59:59 18-06-2026 11:56:16 " [ref=e245]:
+                    - cell [ref=e246]:
+                      - checkbox [ref=e251] [cursor=pointer]
+                    - cell "1" [ref=e252]:
+                      - generic [ref=e253]: "1"
+                    - cell "高级搜索" [ref=e254]:
+                      - generic [ref=e256]: 高级搜索
+                    - cell "Email" [ref=e257]:
+                      - generic [ref=e261]: Email
+                    - cell "12-06-2026 00:00:00" [ref=e262]:
+                      - generic [ref=e263]: 12-06-2026 00:00:00
+                    - cell "18-06-2026 23:59:59" [ref=e264]:
+                      - generic [ref=e265]: 18-06-2026 23:59:59
+                    - cell "18-06-2026 11:56:16" [ref=e266]:
+                      - generic [ref=e268]: 18-06-2026 11:56:16
+                    - cell "" [ref=e269]:
+                      - generic [ref=e271]:
+                        - generic "搜索条件" [ref=e272] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e273] [cursor=pointer]: 
+                  - row "2 高级搜索 Email 12-06-2026 00:00:00 18-06-2026 23:59:59 18-06-2026 11:51:31 " [ref=e274]:
+                    - cell [ref=e275]:
+                      - checkbox [ref=e280] [cursor=pointer]
+                    - cell "2" [ref=e281]:
+                      - generic [ref=e282]: "2"
+                    - cell "高级搜索" [ref=e283]:
+                      - generic [ref=e285]: 高级搜索
+                    - cell "Email" [ref=e286]:
+                      - generic [ref=e290]: Email
+                    - cell "12-06-2026 00:00:00" [ref=e291]:
+                      - generic [ref=e292]: 12-06-2026 00:00:00
+                    - cell "18-06-2026 23:59:59" [ref=e293]:
+                      - generic [ref=e294]: 18-06-2026 23:59:59
+                    - cell "18-06-2026 11:51:31" [ref=e295]:
+                      - generic [ref=e297]: 18-06-2026 11:51:31
+                    - cell "" [ref=e298]:
+                      - generic [ref=e300]:
+                        - generic "搜索条件" [ref=e301] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e302] [cursor=pointer]: 
+                  - row "3 高级搜索 Email 12-06-2026 00:00:00 18-06-2026 23:59:59 18-06-2026 11:51:00 " [ref=e303]:
+                    - cell [ref=e304]:
+                      - checkbox [ref=e309] [cursor=pointer]
+                    - cell "3" [ref=e310]:
+                      - generic [ref=e311]: "3"
+                    - cell "高级搜索" [ref=e312]:
+                      - generic [ref=e314]: 高级搜索
+                    - cell "Email" [ref=e315]:
+                      - generic [ref=e319]: Email
+                    - cell "12-06-2026 00:00:00" [ref=e320]:
+                      - generic [ref=e321]: 12-06-2026 00:00:00
+                    - cell "18-06-2026 23:59:59" [ref=e322]:
+                      - generic [ref=e323]: 18-06-2026 23:59:59
+                    - cell "18-06-2026 11:51:00" [ref=e324]:
+                      - generic [ref=e326]: 18-06-2026 11:51:00
+                    - cell "" [ref=e327]:
+                      - generic [ref=e329]:
+                        - generic "搜索条件" [ref=e330] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e331] [cursor=pointer]: 
+                  - row "4 高级搜索 Email 12-06-2026 00:00:00 18-06-2026 23:59:59 18-06-2026 11:50:57 " [ref=e332]:
+                    - cell [ref=e333]:
+                      - checkbox [ref=e338] [cursor=pointer]
+                    - cell "4" [ref=e339]:
+                      - generic [ref=e340]: "4"
+                    - cell "高级搜索" [ref=e341]:
+                      - generic [ref=e343]: 高级搜索
+                    - cell "Email" [ref=e344]:
+                      - generic [ref=e348]: Email
+                    - cell "12-06-2026 00:00:00" [ref=e349]:
+                      - generic [ref=e350]: 12-06-2026 00:00:00
+                    - cell "18-06-2026 23:59:59" [ref=e351]:
+                      - generic [ref=e352]: 18-06-2026 23:59:59
+                    - cell "18-06-2026 11:50:57" [ref=e353]:
+                      - generic [ref=e355]: 18-06-2026 11:50:57
+                    - cell "" [ref=e356]:
+                      - generic [ref=e358]:
+                        - generic "搜索条件" [ref=e359] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e360] [cursor=pointer]: 
+                  - row "5 高级搜索 Email 12-06-2026 00:00:00 18-06-2026 23:59:59 18-06-2026 11:50:44 " [ref=e361]:
+                    - cell [ref=e362]:
+                      - checkbox [ref=e367] [cursor=pointer]
+                    - cell "5" [ref=e368]:
+                      - generic [ref=e369]: "5"
+                    - cell "高级搜索" [ref=e370]:
+                      - generic [ref=e372]: 高级搜索
+                    - cell "Email" [ref=e373]:
+                      - generic [ref=e377]: Email
+                    - cell "12-06-2026 00:00:00" [ref=e378]:
+                      - generic [ref=e379]: 12-06-2026 00:00:00
+                    - cell "18-06-2026 23:59:59" [ref=e380]:
+                      - generic [ref=e381]: 18-06-2026 23:59:59
+                    - cell "18-06-2026 11:50:44" [ref=e382]:
+                      - generic [ref=e384]: 18-06-2026 11:50:44
+                    - cell "" [ref=e385]:
+                      - generic [ref=e387]:
+                        - generic "搜索条件" [ref=e388] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e389] [cursor=pointer]: 
+                  - row "6 高级搜索 Email 12-06-2026 00:00:00 18-06-2026 23:59:59 18-06-2026 11:49:35 " [ref=e390]:
+                    - cell [ref=e391]:
+                      - checkbox [ref=e396] [cursor=pointer]
+                    - cell "6" [ref=e397]:
+                      - generic [ref=e398]: "6"
+                    - cell "高级搜索" [ref=e399]:
+                      - generic [ref=e401]: 高级搜索
+                    - cell "Email" [ref=e402]:
+                      - generic [ref=e406]: Email
+                    - cell "12-06-2026 00:00:00" [ref=e407]:
+                      - generic [ref=e408]: 12-06-2026 00:00:00
+                    - cell "18-06-2026 23:59:59" [ref=e409]:
+                      - generic [ref=e410]: 18-06-2026 23:59:59
+                    - cell "18-06-2026 11:49:35" [ref=e411]:
+                      - generic [ref=e413]: 18-06-2026 11:49:35
+                    - cell "" [ref=e414]:
+                      - generic [ref=e416]:
+                        - generic "搜索条件" [ref=e417] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e418] [cursor=pointer]: 
+                  - row "7 高级搜索 Email 15-06-2026 00:00:00 15-06-2026 23:59:59 18-06-2026 11:48:47 " [ref=e419]:
+                    - cell [ref=e420]:
+                      - checkbox [ref=e425] [cursor=pointer]
+                    - cell "7" [ref=e426]:
+                      - generic [ref=e427]: "7"
+                    - cell "高级搜索" [ref=e428]:
+                      - generic [ref=e430]: 高级搜索
+                    - cell "Email" [ref=e431]:
+                      - generic [ref=e435]: Email
+                    - cell "15-06-2026 00:00:00" [ref=e436]:
+                      - generic [ref=e437]: 15-06-2026 00:00:00
+                    - cell "15-06-2026 23:59:59" [ref=e438]:
+                      - generic [ref=e439]: 15-06-2026 23:59:59
+                    - cell "18-06-2026 11:48:47" [ref=e440]:
+                      - generic [ref=e442]: 18-06-2026 11:48:47
+                    - cell "" [ref=e443]:
+                      - generic [ref=e445]:
+                        - generic "搜索条件" [ref=e446] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e447] [cursor=pointer]: 
+                  - row "8 高级搜索 Email 15-06-2026 00:00:00 15-06-2026 23:59:59 18-06-2026 11:48:29 " [ref=e448]:
+                    - cell [ref=e449]:
+                      - checkbox [ref=e454] [cursor=pointer]
+                    - cell "8" [ref=e455]:
+                      - generic [ref=e456]: "8"
+                    - cell "高级搜索" [ref=e457]:
+                      - generic [ref=e459]: 高级搜索
+                    - cell "Email" [ref=e460]:
+                      - generic [ref=e464]: Email
+                    - cell "15-06-2026 00:00:00" [ref=e465]:
+                      - generic [ref=e466]: 15-06-2026 00:00:00
+                    - cell "15-06-2026 23:59:59" [ref=e467]:
+                      - generic [ref=e468]: 15-06-2026 23:59:59
+                    - cell "18-06-2026 11:48:29" [ref=e469]:
+                      - generic [ref=e471]: 18-06-2026 11:48:29
+                    - cell "" [ref=e472]:
+                      - generic [ref=e474]:
+                        - generic "搜索条件" [ref=e475] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e476] [cursor=pointer]: 
+                  - row "9 高级搜索 Email 15-06-2026 00:00:00 15-06-2026 23:59:59 18-06-2026 11:48:28 " [ref=e477]:
+                    - cell [ref=e478]:
+                      - checkbox [ref=e483] [cursor=pointer]
+                    - cell "9" [ref=e484]:
+                      - generic [ref=e485]: "9"
+                    - cell "高级搜索" [ref=e486]:
+                      - generic [ref=e488]: 高级搜索
+                    - cell "Email" [ref=e489]:
+                      - generic [ref=e493]: Email
+                    - cell "15-06-2026 00:00:00" [ref=e494]:
+                      - generic [ref=e495]: 15-06-2026 00:00:00
+                    - cell "15-06-2026 23:59:59" [ref=e496]:
+                      - generic [ref=e497]: 15-06-2026 23:59:59
+                    - cell "18-06-2026 11:48:28" [ref=e498]:
+                      - generic [ref=e500]: 18-06-2026 11:48:28
+                    - cell "" [ref=e501]:
+                      - generic [ref=e503]:
+                        - generic "搜索条件" [ref=e504] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e505] [cursor=pointer]: 
+                  - row "10 高级搜索 Email 15-06-2026 00:00:00 15-06-2026 23:59:59 18-06-2026 11:48:17 " [ref=e506]:
+                    - cell [ref=e507]:
+                      - checkbox [ref=e512] [cursor=pointer]
+                    - cell "10" [ref=e513]:
+                      - generic [ref=e514]: "10"
+                    - cell "高级搜索" [ref=e515]:
+                      - generic [ref=e517]: 高级搜索
+                    - cell "Email" [ref=e518]:
+                      - generic [ref=e522]: Email
+                    - cell "15-06-2026 00:00:00" [ref=e523]:
+                      - generic [ref=e524]: 15-06-2026 00:00:00
+                    - cell "15-06-2026 23:59:59" [ref=e525]:
+                      - generic [ref=e526]: 15-06-2026 23:59:59
+                    - cell "18-06-2026 11:48:17" [ref=e527]:
+                      - generic [ref=e529]: 18-06-2026 11:48:17
+                    - cell "" [ref=e530]:
+                      - generic [ref=e532]:
+                        - generic "搜索条件" [ref=e533] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e534] [cursor=pointer]: 
+                  - row "11 高级搜索 Email 15-06-2026 00:00:00 15-06-2026 23:59:59 18-06-2026 11:48:12 " [ref=e535]:
+                    - cell [ref=e536]:
+                      - checkbox [ref=e541] [cursor=pointer]
+                    - cell "11" [ref=e542]:
+                      - generic [ref=e543]: "11"
+                    - cell "高级搜索" [ref=e544]:
+                      - generic [ref=e546]: 高级搜索
+                    - cell "Email" [ref=e547]:
+                      - generic [ref=e551]: Email
+                    - cell "15-06-2026 00:00:00" [ref=e552]:
+                      - generic [ref=e553]: 15-06-2026 00:00:00
+                    - cell "15-06-2026 23:59:59" [ref=e554]:
+                      - generic [ref=e555]: 15-06-2026 23:59:59
+                    - cell "18-06-2026 11:48:12" [ref=e556]:
+                      - generic [ref=e558]: 18-06-2026 11:48:12
+                    - cell "" [ref=e559]:
+                      - generic [ref=e561]:
+                        - generic "搜索条件" [ref=e562] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e563] [cursor=pointer]: 
+                  - row "12 高级搜索 Email 12-06-2026 00:00:00 18-06-2026 23:59:59 18-06-2026 11:48:05 " [ref=e564]:
+                    - cell [ref=e565]:
+                      - checkbox [ref=e570] [cursor=pointer]
+                    - cell "12" [ref=e571]:
+                      - generic [ref=e572]: "12"
+                    - cell "高级搜索" [ref=e573]:
+                      - generic [ref=e575]: 高级搜索
+                    - cell "Email" [ref=e576]:
+                      - generic [ref=e580]: Email
+                    - cell "12-06-2026 00:00:00" [ref=e581]:
+                      - generic [ref=e582]: 12-06-2026 00:00:00
+                    - cell "18-06-2026 23:59:59" [ref=e583]:
+                      - generic [ref=e584]: 18-06-2026 23:59:59
+                    - cell "18-06-2026 11:48:05" [ref=e585]:
+                      - generic [ref=e587]: 18-06-2026 11:48:05
+                    - cell "" [ref=e588]:
+                      - generic [ref=e590]:
+                        - generic "搜索条件" [ref=e591] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e592] [cursor=pointer]: 
+                  - row "13 高级搜索 Email 12-06-2026 00:00:00 18-06-2026 23:59:59 18-06-2026 11:47:58 " [ref=e593]:
+                    - cell [ref=e594]:
+                      - checkbox [ref=e599] [cursor=pointer]
+                    - cell "13" [ref=e600]:
+                      - generic [ref=e601]: "13"
+                    - cell "高级搜索" [ref=e602]:
+                      - generic [ref=e604]: 高级搜索
+                    - cell "Email" [ref=e605]:
+                      - generic [ref=e609]: Email
+                    - cell "12-06-2026 00:00:00" [ref=e610]:
+                      - generic [ref=e611]: 12-06-2026 00:00:00
+                    - cell "18-06-2026 23:59:59" [ref=e612]:
+                      - generic [ref=e613]: 18-06-2026 23:59:59
+                    - cell "18-06-2026 11:47:58" [ref=e614]:
+                      - generic [ref=e616]: 18-06-2026 11:47:58
+                    - cell "" [ref=e617]:
+                      - generic [ref=e619]:
+                        - generic "搜索条件" [ref=e620] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e621] [cursor=pointer]: 
+                  - row "14 高级搜索 Email 12-06-2026 00:00:00 18-06-2026 23:59:59 18-06-2026 11:47:27 " [ref=e622]:
+                    - cell [ref=e623]:
+                      - checkbox [ref=e628] [cursor=pointer]
+                    - cell "14" [ref=e629]:
+                      - generic [ref=e630]: "14"
+                    - cell "高级搜索" [ref=e631]:
+                      - generic [ref=e633]: 高级搜索
+                    - cell "Email" [ref=e634]:
+                      - generic [ref=e638]: Email
+                    - cell "12-06-2026 00:00:00" [ref=e639]:
+                      - generic [ref=e640]: 12-06-2026 00:00:00
+                    - cell "18-06-2026 23:59:59" [ref=e641]:
+                      - generic [ref=e642]: 18-06-2026 23:59:59
+                    - cell "18-06-2026 11:47:27" [ref=e643]:
+                      - generic [ref=e645]: 18-06-2026 11:47:27
+                    - cell "" [ref=e646]:
+                      - generic [ref=e648]:
+                        - generic "搜索条件" [ref=e649] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e650] [cursor=pointer]: 
+                  - row "15 高级搜索 Email 15-06-2026 00:00:00 15-06-2026 23:59:59 18-06-2026 11:45:34 " [ref=e651]:
+                    - cell [ref=e652]:
+                      - checkbox [ref=e657] [cursor=pointer]
+                    - cell "15" [ref=e658]:
+                      - generic [ref=e659]: "15"
+                    - cell "高级搜索" [ref=e660]:
+                      - generic [ref=e662]: 高级搜索
+                    - cell "Email" [ref=e663]:
+                      - generic [ref=e667]: Email
+                    - cell "15-06-2026 00:00:00" [ref=e668]:
+                      - generic [ref=e669]: 15-06-2026 00:00:00
+                    - cell "15-06-2026 23:59:59" [ref=e670]:
+                      - generic [ref=e671]: 15-06-2026 23:59:59
+                    - cell "18-06-2026 11:45:34" [ref=e672]:
+                      - generic [ref=e674]: 18-06-2026 11:45:34
+                    - cell "" [ref=e675]:
+                      - generic [ref=e677]:
+                        - generic "搜索条件" [ref=e678] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e679] [cursor=pointer]: 
+                  - row "16 高级搜索 Email 12-06-2026 00:00:00 18-06-2026 23:59:59 18-06-2026 11:45:24 " [ref=e680]:
+                    - cell [ref=e681]:
+                      - checkbox [ref=e686] [cursor=pointer]
+                    - cell "16" [ref=e687]:
+                      - generic [ref=e688]: "16"
+                    - cell "高级搜索" [ref=e689]:
+                      - generic [ref=e691]: 高级搜索
+                    - cell "Email" [ref=e692]:
+                      - generic [ref=e696]: Email
+                    - cell "12-06-2026 00:00:00" [ref=e697]:
+                      - generic [ref=e698]: 12-06-2026 00:00:00
+                    - cell "18-06-2026 23:59:59" [ref=e699]:
+                      - generic [ref=e700]: 18-06-2026 23:59:59
+                    - cell "18-06-2026 11:45:24" [ref=e701]:
+                      - generic [ref=e703]: 18-06-2026 11:45:24
+                    - cell "" [ref=e704]:
+                      - generic [ref=e706]:
+                        - generic "搜索条件" [ref=e707] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e708] [cursor=pointer]: 
+                  - row "17 高级搜索 Email 12-06-2026 00:00:00 18-06-2026 23:59:59 18-06-2026 11:44:28 " [ref=e709]:
+                    - cell [ref=e710]:
+                      - checkbox [ref=e715] [cursor=pointer]
+                    - cell "17" [ref=e716]:
+                      - generic [ref=e717]: "17"
+                    - cell "高级搜索" [ref=e718]:
+                      - generic [ref=e720]: 高级搜索
+                    - cell "Email" [ref=e721]:
+                      - generic [ref=e725]: Email
+                    - cell "12-06-2026 00:00:00" [ref=e726]:
+                      - generic [ref=e727]: 12-06-2026 00:00:00
+                    - cell "18-06-2026 23:59:59" [ref=e728]:
+                      - generic [ref=e729]: 18-06-2026 23:59:59
+                    - cell "18-06-2026 11:44:28" [ref=e730]:
+                      - generic [ref=e732]: 18-06-2026 11:44:28
+                    - cell "" [ref=e733]:
+                      - generic [ref=e735]:
+                        - generic "搜索条件" [ref=e736] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e737] [cursor=pointer]: 
+                  - row "18 高级搜索 Email 12-06-2026 00:00:00 18-06-2026 23:59:59 18-06-2026 11:43:55 " [ref=e738]:
+                    - cell [ref=e739]:
+                      - checkbox [ref=e744] [cursor=pointer]
+                    - cell "18" [ref=e745]:
+                      - generic [ref=e746]: "18"
+                    - cell "高级搜索" [ref=e747]:
+                      - generic [ref=e749]: 高级搜索
+                    - cell "Email" [ref=e750]:
+                      - generic [ref=e754]: Email
+                    - cell "12-06-2026 00:00:00" [ref=e755]:
+                      - generic [ref=e756]: 12-06-2026 00:00:00
+                    - cell "18-06-2026 23:59:59" [ref=e757]:
+                      - generic [ref=e758]: 18-06-2026 23:59:59
+                    - cell "18-06-2026 11:43:55" [ref=e759]:
+                      - generic [ref=e761]: 18-06-2026 11:43:55
+                    - cell "" [ref=e762]:
+                      - generic [ref=e764]:
+                        - generic "搜索条件" [ref=e765] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e766] [cursor=pointer]: 
+                  - row "19 高级搜索 Email 12-06-2026 00:00:00 18-06-2026 23:59:59 18-06-2026 11:43:38 " [ref=e767]:
+                    - cell [ref=e768]:
+                      - checkbox [ref=e773] [cursor=pointer]
+                    - cell "19" [ref=e774]:
+                      - generic [ref=e775]: "19"
+                    - cell "高级搜索" [ref=e776]:
+                      - generic [ref=e778]: 高级搜索
+                    - cell "Email" [ref=e779]:
+                      - generic [ref=e783]: Email
+                    - cell "12-06-2026 00:00:00" [ref=e784]:
+                      - generic [ref=e785]: 12-06-2026 00:00:00
+                    - cell "18-06-2026 23:59:59" [ref=e786]:
+                      - generic [ref=e787]: 18-06-2026 23:59:59
+                    - cell "18-06-2026 11:43:38" [ref=e788]:
+                      - generic [ref=e790]: 18-06-2026 11:43:38
+                    - cell "" [ref=e791]:
+                      - generic [ref=e793]:
+                        - generic "搜索条件" [ref=e794] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e795] [cursor=pointer]: 
+                  - row "20 高级搜索 Email 12-06-2026 00:00:00 18-06-2026 23:59:59 18-06-2026 11:43:34 " [ref=e796]:
+                    - cell [ref=e797]:
+                      - checkbox [ref=e802] [cursor=pointer]
+                    - cell "20" [ref=e803]:
+                      - generic [ref=e804]: "20"
+                    - cell "高级搜索" [ref=e805]:
+                      - generic [ref=e807]: 高级搜索
+                    - cell "Email" [ref=e808]:
+                      - generic [ref=e812]: Email
+                    - cell "12-06-2026 00:00:00" [ref=e813]:
+                      - generic [ref=e814]: 12-06-2026 00:00:00
+                    - cell "18-06-2026 23:59:59" [ref=e815]:
+                      - generic [ref=e816]: 18-06-2026 23:59:59
+                    - cell "18-06-2026 11:43:34" [ref=e817]:
+                      - generic [ref=e819]: 18-06-2026 11:43:34
+                    - cell "" [ref=e820]:
+                      - generic [ref=e822]:
+                        - generic "搜索条件" [ref=e823] [cursor=pointer]: 
+                        - generic "查看详情" [ref=e824] [cursor=pointer]: 
+            - list [ref=e827]:
+              - generic [ref=e828]: 共 110 条
+              - listitem "上一页" [ref=e829]:
+                - generic [ref=e831] [cursor=pointer]: 
+              - listitem "1" [ref=e832] [cursor=pointer]
+              - listitem "2" [ref=e833] [cursor=pointer]
+              - listitem "3" [ref=e834] [cursor=pointer]
+              - listitem "向后 5 页" [ref=e835] [cursor=pointer]:
+                - generic [ref=e836]:
+                  - text: 
+                  - generic [ref=e837]: 
+              - listitem "6" [ref=e838] [cursor=pointer]
+              - listitem "下一页" [ref=e839] [cursor=pointer]:
+                - generic [ref=e841]: 
+              - generic [ref=e846] [cursor=pointer]:
+                - generic [ref=e847]: 20 条/页
+                - generic [ref=e848]: 
+          - text: 
+        - paragraph
+  - generic:     
+  - text:    
+  - generic:  *    
+  - text:    
+  - generic:  *    
+  - generic: 
+  - text:      
+  - generic: 
+  - text:    

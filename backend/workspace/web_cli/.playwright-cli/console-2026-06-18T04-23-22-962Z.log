@@ -1,0 +1,10 @@
+[       5ms] [LOG] route:beforeEach fromName Home toName null undefined undefined @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:175
+[       5ms] [LOG] route:beforeEach getRouteFromTo {} @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:175
+[       6ms] [LOG] route:beforeEach fromName Home toName 404 undefined undefined @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:175
+[       7ms] [LOG] route:beforeEach getRouteFromTo {name: 404, meta: Object, path: /404, hash: , query: Object} @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:175
+[    6084ms] [LOG] route:beforeEach fromName 404 toName null undefined undefined @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:175
+[    6084ms] [LOG] route:beforeEach getRouteFromTo {} @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:175
+[    7157ms] [LOG] route:beforeEach fromName 404 toName Home undefined undefined @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:175
+[    7157ms] [LOG] route:beforeEach getRouteFromTo {name: Home, meta: Object, path: /home, hash: , query: Object} @ http://192.168.80.158:8104/js/chunk-vendors.226d1429.js:175
+[    7245ms] [LOG] 链接成功 Event @ http://192.168.80.158:8104/js/chunk-3ae31cce.6b1f9c5c.js:0
+[    7253ms] [LOG] 心跳正常 @ http://192.168.80.158:8104/js/chunk-3ae31cce.6b1f9c5c.js:0
